@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Little Universe of Our Friendship 🌌 — For Sanjana</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Quicksand:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Sparkle trail canvas -->
+  <canvas id="sparkle-canvas"></canvas>
+
+  <!-- Opening Screen -->
+  <section id="opening" class="screen active">
+    <canvas id="starfield"></canvas>
+    <div class="opening-glow"></div>
+    <div class="opening-content">
+      <div class="opening-stars-deco">✦ ✧ ✦</div>
+      <h1 class="opening-title">
+        <span class="line">Hey Sanjana ✨</span>
+      </h1>
+      <p class="opening-subtitle typewriter" data-text="I created a small universe for you..."></p>
+      <p class="opening-subtitle typewriter delay-1" data-text="because one ordinary page was not enough for an extraordinary friend."></p>
+      <button id="enter-btn" class="enter-btn">
+        <span class="btn-glow"></span>
+        <span class="btn-text">Enter Our Universe 🚀</span>
+      </button>
+    </div>
+    <div class="scroll-hint">✦ click the stars for secrets ✦</div>
+  </section>
+
+  <!-- Main Universe -->
+  <main id="universe" class="hidden">
+
+    <!-- Floating background stars -->
+    <div class="bg-particles" id="bg-particles"></div>
+
+    <!-- Navigation dots -->
+    <nav class="section-nav" id="section-nav">
+      <button data-section="story" title="Our Story">🌱</button>
+      <button data-section="special" title="Why You're Special">🌸</button>
+      <button data-section="memories" title="Memory Galaxy">📸</button>
+      <button data-section="music" title="Music Corner">🎧</button>
+      <button data-section="letter" title="Secret Letter">💌</button>
+      <button data-section="surprise" title="Final Surprise">🎁</button>
+    </nav>
+
+    <!-- Section 1: Our Story -->
+    <section id="story" class="universe-section">
+      <div class="section-header">
+        <span class="section-icon">🌱</span>
+        <h2>Our Story</h2>
+        <p class="section-tagline">Every great friendship has a beginning...</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-line"></div>
+        <div class="timeline-item" data-side="left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-date">The Beginning</span>
+            <h3>The Day We Met 🌟</h3>
+            <p>That first moment when our paths crossed — little did we know it was the start of something beautiful.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-side="right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-date">Early Days</span>
+            <h3>Our First Conversations 💬</h3>
+            <p>From hello to hours of talking — every word brought us closer and turned strangers into soulmates.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-side="left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-date">Unforgettable</span>
+            <h3>Funny Moments 😂</h3>
+            <p>Inside jokes, random laughs, and moments so silly they still make us smile. Pure joy, wrapped in friendship.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-side="right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-date">Forever</span>
+            <h3>Special Memories 💫</h3>
+            <p>Every shared secret, every late-night talk, every adventure — etched in our hearts forever.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Why Sanjana Is Special -->
+    <section id="special" class="universe-section">
+      <div class="section-header">
+        <span class="section-icon">🌸</span>
+        <h2>Why Sanjana Is Special</h2>
+        <p class="section-tagline">Some people light up your world — you're one of them</p>
+      </div>
+      <div class="special-cards">
+        <div class="special-card" style="--i: 0">
+          <div class="card-glow"></div>
+          <span class="card-emoji">🤗</span>
+          <h3>Always Supports Me</h3>
+          <p>Through every up and down, you've been my steady anchor — always there, always believing in me.</p>
+        </div>
+        <div class="special-card" style="--i: 1">
+          <div class="card-glow"></div>
+          <span class="card-emoji">💭</span>
+          <h3>Understands Me</h3>
+          <p>You see the real me — the unspoken words, the hidden feelings. That kind of understanding is rare and precious.</p>
+        </div>
+        <div class="special-card" style="--i: 2">
+          <div class="card-glow"></div>
+          <span class="card-emoji">✨</span>
+          <h3>Makes Every Moment Better</h3>
+          <p>Ordinary days become extraordinary when you're around. You turn the mundane into magic.</p>
+        </div>
+        <div class="special-card" style="--i: 3">
+          <div class="card-glow"></div>
+          <span class="card-emoji">🌈</span>
+          <h3>Brings Happiness</h3>
+          <p>Your smile, your laugh, your presence — pure sunshine that brightens even the cloudiest days.</p>
+        </div>
+        <div class="special-card" style="--i: 4">
+          <div class="card-glow"></div>
+          <span class="card-emoji">💎</span>
+          <h3>A True & Precious Friend</h3>
+          <p>Not just a friend — a treasure. Someone I'd choose again and again, in every lifetime.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Memory Galaxy -->
+    <section id="memories" class="universe-section">
+      <div class="section-header">
+        <span class="section-icon">📸</span>
+        <h2>Memory Galaxy</h2>
+        <p class="section-tagline">Click a memory to relive the moment</p>
+      </div>
+      <div class="polaroid-galaxy">
+        <div class="polaroid" style="--rotate: -8deg; --x: 5%; --y: 10%; --delay: 0s">
+          <div class="polaroid-inner">
+            <div class="polaroid-photo">
+              <img src="images/memory1.png" alt="College days together">
+            </div>
+            <p class="polaroid-caption">College days together</p>
+          </div>
+          <div class="memory-message">Standing side by side in college — every hallway felt like an adventure with you! 💕</div>
+        </div>
+        <div class="polaroid" style="--rotate: 5deg; --x: 35%; --y: 5%; --delay: 0.2s">
+          <div class="polaroid-inner">
+            <div class="polaroid-photo">
+              <img src="images/memory2.png" alt="Dressed up and shining">
+            </div>
+            <p class="polaroid-caption">Dressed up & shining</p>
+          </div>
+          <div class="memory-message">You looked absolutely stunning — and that smile could light up any room! ✨</div>
+        </div>
+        <div class="polaroid" style="--rotate: -3deg; --x: 65%; --y: 15%; --delay: 0.4s">
+          <div class="polaroid-inner">
+            <div class="polaroid-photo">
+              <img src="images/memory3.png" alt="Where it all began">
+            </div>
+            <p class="polaroid-caption">Where it all began</p>
+          </div>
+          <div class="memory-message">School hallways, shared uniforms, and smiles that started our beautiful friendship. 🌱</div>
+        </div>
+        <div class="polaroid" style="--rotate: 7deg; --x: 15%; --y: 45%; --delay: 0.6s">
+          <div class="polaroid-inner">
+            <div class="polaroid-photo">
+              <img src="images/memory4.png" alt="SASI memories">
+            </div>
+            <p class="polaroid-caption">SASI memories</p>
+          </div>
+          <div class="memory-message">Engineering days at SASI — learning, growing, and making memories together! 🎓</div>
+        </div>
+        <div class="polaroid" style="--rotate: -6deg; --x: 50%; --y: 40%; --delay: 0.8s">
+          <div class="polaroid-inner">
+            <div class="polaroid-photo">
+              <img src="images/memory5.png" alt="Side by side always">
+            </div>
+            <p class="polaroid-caption">Side by side always</p>
+          </div>
+          <div class="memory-message">Through every chapter of life — you've always been right there beside me. 💫</div>
+        </div>
+        <div class="polaroid" style="--rotate: 4deg; --x: 75%; --y: 50%; --delay: 1s">
+          <div class="polaroid-inner">
+            <div class="polaroid-photo">
+              <img src="images/memory6.png" alt="That beautiful smile">
+            </div>
+            <p class="polaroid-caption">That beautiful smile</p>
+          </div>
+          <div class="memory-message">Sanjana, your smile is one of my favorite things in this universe. Always and forever! 💖</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Friendship Music Corner -->
+    <section id="music" class="universe-section">
+      <div class="section-header">
+        <span class="section-icon">🎧</span>
+        <h2>Friendship Music Corner</h2>
+        <p class="section-tagline typewriter-music" data-text="Some songs remind me of our friendship."></p>
+      </div>
+      <div class="music-player">
+        <div class="vinyl-container">
+          <div class="vinyl" id="vinyl">
+            <div class="vinyl-label">♪</div>
+            <div class="vinyl-grooves"></div>
+          </div>
+          <div class="music-waves" id="music-waves">
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+        <button id="music-btn" class="music-btn" aria-label="Play friendship music">
+          <span class="music-btn-icon">▶</span>
+          <span class="music-btn-text">Play Our Song</span>
+        </button>
+        <audio id="friendship-song" src="audio/our-song.mpeg" preload="auto"></audio>
+        <p class="music-note">🎵 Every melody carries a memory of us</p>
+      </div>
+    </section>
+
+    <!-- Section 5: Secret Letter -->
+    <section id="letter" class="universe-section">
+      <div class="section-header">
+        <span class="section-icon">💌</span>
+        <h2>Secret Letter</h2>
+        <p class="section-tagline">A message written just for you</p>
+      </div>
+      <div class="envelope-container">
+        <div class="envelope" id="envelope">
+          <div class="envelope-back"></div>
+          <div class="envelope-flap"></div>
+          <div class="envelope-front"></div>
+          <div class="envelope-seal">🔒</div>
+          <div class="letter" id="letter-content">
+            <div class="letter-paper">
+              <p class="letter-greeting">Dear Sanjana💖,</p>
+              <p>Every laugh, every memory, and every conversation with you means a lot to me.</p>
+              <p>No matter where life takes us, I hope our friendship always stays strong and special.</p>
+              <p>I'm truly lucky to have a best friend like you. Wishing you endless happiness and smiles.</p>
+              <p class="letter-signoff">Happy Best Friend Day, Sanjana! 🤍✨</p>
+
+            </div>
+          </div>
+        </div>
+        <p class="envelope-hint" id="envelope-hint">Click the envelope to open ✨</p>
+      </div>
+    </section>
+
+    <!-- Section 6: Final Surprise -->
+    <section id="surprise" class="universe-section final-section">
+      <canvas id="confetti-canvas"></canvas>
+      <div class="final-stars"></div>
+      <div class="final-content">
+        <div class="final-glow"></div>
+        <h2 class="final-message">
+          <span class="final-line">Sanjana, you are not just a friend,</span>
+          <span class="final-line highlight">you are a beautiful part of my story. ✨</span>
+        </h2>
+        <div class="final-hearts">💫 🌟 💫</div>
+        <p class="final-footer">Made with love, for the best friend in the universe 🌌</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Photo modal -->
+  <div class="photo-modal" id="photo-modal">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close">✕</button>
+      <div class="modal-photo" id="modal-photo"></div>
+      <p class="modal-message" id="modal-message"></p>
+    </div>
+  </div>
+
+  <!-- Hidden star surprise tooltip -->
+  <div class="star-surprise" id="star-surprise"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
